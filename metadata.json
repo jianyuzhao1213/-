@@ -1,0 +1,7 @@
+{
+  "name": "Copy of CineFrame Director",
+  "description": "A professional tool for directors and storyboard artists to transform a single reference image into a complete, cinematic shot sequence for AI video generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
